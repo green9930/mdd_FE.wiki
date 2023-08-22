@@ -12,4 +12,4 @@
 
 [<b>🚨 coding convention</b>](https://github.com/green9930/mdd_FE/wiki/%F0%9F%9A%A8-coding-convention)  
   
-[<b>💡 commit convention</b>]()
+[<b>💡 commit convention</b>](https://github.com/green9930/mdd_FE/wiki/%F0%9F%92%A1-commit-convention)
