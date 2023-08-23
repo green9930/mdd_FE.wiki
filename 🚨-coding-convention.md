@@ -1,6 +1,4 @@
-## 🚨 coding convention
-
-### 📌 folder / files
+## 📌 folder / files
 
 - 폴더 이름은 `camelCase`로 작성합니다.
 - 파일 이름은 `PascalCase`로 작성합니다.
@@ -25,7 +23,7 @@
     export const MEMBERNAME_MAX_LENGTH = 20;
     ```
     
-### 📌 code
+## 📌 code
 
 - 컴포넌트는 arrow function으로 작성합니다.
 - 상수는 `SCREAMING_SNAKE_CASE`로 작성합니다.
@@ -33,7 +31,7 @@
 - (typescript) interface 선언은 `PascalCase`로 작성합니다.
 - (typescript) type 선언은 `PascalCase`로 작성합니다.
 
-### 📌 etc.
+## 📌 etc.
 
 - 라이브러리 설치가 필요한 경우 팀원과 상의 후 결정합니다.
   
